@@ -118,9 +118,6 @@ A hands-on Windows security investigation lab involving event log analysis, auth
 ---
 
 ## 🏆 Certifications
-
-- AWS Academy Cloud Foundations
-- AWS Academy Cloud Security Foundations
 - Fundamentals of Cybersecurity - Zscaler
 - Introduction to Networking for Cyber Professionals - Zscaler
 - Oracle Database Programming with SQL
