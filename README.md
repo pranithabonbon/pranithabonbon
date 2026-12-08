@@ -103,19 +103,34 @@ A hands-on Windows security investigation lab involving event log analysis, auth
 
 ---
 
-## 📊 GitHub Statistics
+---
+
+## 💡 What I'm Working On
+
+- Exploring Generative AI and LLM-powered applications.
+- Building full-stack applications using React and Flask.
+- Improving my problem-solving and DSA skills.
+- Exploring the intersection of AI and cybersecurity.
+
+---
+
+## 🌐 Explore My Work
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=pranithabonbon&show_icons=true&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/pranithabonbon/WriteWise-AI">
+  <img src="https://img.shields.io/badge/WriteWise_AI-Explore_Project-8B5CF6?style=for-the-badge"/>
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranithabonbon&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/pranithabonbon/WhatsApp-Forensics-Dashboard">
+  <img src="https://img.shields.io/badge/WhatsApp_Forensics-Explore_Project-2563EB?style=for-the-badge"/>
+</a>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=pranithabonbon&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/pranithabonbon">
+  <img src="https://img.shields.io/badge/More_Projects-181717?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
-
----
 
 ## 🏆 Certifications
 - Fundamentals of Cybersecurity - Zscaler
